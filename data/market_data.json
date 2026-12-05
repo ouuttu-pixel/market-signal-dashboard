@@ -1,17 +1,17 @@
 {
-  "lastUpdated": "2026-12-03T20:26:33.487379+00:00",
+  "lastUpdated": "2026-12-05T02:18:27.192944+00:00",
   "dax": {
-    "close": 25812.68,
-    "changePct": 0.04,
-    "sma200": 25013.28,
+    "close": 25917.05,
+    "changePct": 0.45,
+    "sma200": 25013.8,
     "high20": 26771.88,
     "aboveSma200": true,
     "new20DayHigh": false,
     "direction": "up"
   },
   "vix": {
-    "close": 18.62,
-    "changePct": 1.31,
+    "close": 21.67,
+    "changePct": 17.39,
     "direction": "up"
   },
   "breadth": {
@@ -30,7 +30,8 @@
     "reasons": [
       "VIX nousee",
       "Markkinaleveys heikkenee",
-      "DAX on edelleen korkealla / nousutrendissä"
+      "DAX on edelleen korkealla / nousutrendissä",
+      "VIX on tehnyt korkeamman pohjan viimeisen 5 kaupankäyntipäivän aikana"
     ]
   },
   "dataQualityNotes": [
