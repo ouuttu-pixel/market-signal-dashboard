@@ -1,22 +1,22 @@
 {
-  "lastUpdated": "2026-12-17T01:19:10.605426+00:00",
+  "lastUpdated": "2026-12-17T23:23:43.123080+00:00",
   "dax": {
-    "close": 24823.37,
-    "changePct": -2.11,
-    "sma200": 25050.12,
+    "close": 25175.51,
+    "changePct": 0.13,
+    "sma200": 25059.63,
     "high20": 25975.26,
-    "aboveSma200": false,
+    "aboveSma200": true,
     "new20DayHigh": false,
-    "direction": "down"
+    "direction": "up"
   },
   "vix": {
-    "close": 23.77,
-    "changePct": -6.42,
+    "close": 20.38,
+    "changePct": -14.26,
     "direction": "down"
   },
   "breadth": {
-    "value": 35.9,
-    "previousValue": 43.59,
+    "value": 23.08,
+    "previousValue": 35.9,
     "direction": "down",
     "successfulTickers": 39,
     "failedTickers": [
@@ -24,12 +24,11 @@
     ]
   },
   "signal": {
-    "state": "WAIT",
-    "label": "Odota / neutraali",
-    "meaning": "Ei selvää etua",
+    "state": "CAUTION",
+    "label": "Ensimmäiset varoitusmerkit",
+    "meaning": "Nousun laatu alkaa heiketä",
     "reasons": [
-      "Signaalit ovat ristiriitaisia tai neutraaleja",
-      "Selvää etua long- tai short-puolelle ei ole"
+      "DAX nousee, mutta markkinaleveys heikkenee"
     ]
   },
   "dataQualityNotes": [
