@@ -1,22 +1,22 @@
 {
-  "lastUpdated": "2026-12-25T23:44:42.350717+00:00",
+  "lastUpdated": "2026-12-29T02:48:12.300701+00:00",
   "dax": {
-    "close": 26305.62,
-    "changePct": 1.41,
-    "sma200": 25110.96,
-    "high20": 26305.62,
+    "close": 26454.58,
+    "changePct": 0.57,
+    "sma200": 25125.41,
+    "high20": 26454.58,
     "aboveSma200": true,
     "new20DayHigh": true,
     "direction": "up"
   },
   "vix": {
-    "close": 14.82,
-    "changePct": -5.48,
-    "direction": "down"
+    "close": 15.43,
+    "changePct": 4.12,
+    "direction": "up"
   },
   "breadth": {
-    "value": 76.92,
-    "previousValue": 66.67,
+    "value": 82.05,
+    "previousValue": 76.92,
     "direction": "up",
     "successfulTickers": 39,
     "failedTickers": [
@@ -24,15 +24,11 @@
     ]
   },
   "signal": {
-    "state": "STRONG_LONG",
-    "label": "Erittäin vahva risk-on",
-    "meaning": "Nousu saa erittäin vahvaa tukea",
+    "state": "CAUTION",
+    "label": "Ensimmäiset varoitusmerkit",
+    "meaning": "Nousun laatu alkaa heiketä",
     "reasons": [
-      "DAX on 200 päivän SMA:n yläpuolella",
-      "DAX sulkeutui edellistä päivää ylemmäs",
-      "VIX laskee",
-      "Markkinaleveys paranee",
-      "Markkinaleveys on vahva, vähintään 60 %"
+      "DAX nousee, mutta VIX nousee mukana"
     ]
   },
   "dataQualityNotes": [
