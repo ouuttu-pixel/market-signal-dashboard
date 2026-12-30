@@ -1,17 +1,17 @@
 {
-  "lastUpdated": "2026-12-29T02:48:12.300701+00:00",
+  "lastUpdated": "2026-12-30T01:13:28.101154+00:00",
   "dax": {
-    "close": 26454.58,
-    "changePct": 0.57,
-    "sma200": 25125.41,
-    "high20": 26454.58,
+    "close": 26493.64,
+    "changePct": 0.71,
+    "sma200": 25125.61,
+    "high20": 26493.64,
     "aboveSma200": true,
     "new20DayHigh": true,
     "direction": "up"
   },
   "vix": {
-    "close": 15.43,
-    "changePct": 4.12,
+    "close": 15.55,
+    "changePct": 0.78,
     "direction": "up"
   },
   "breadth": {
